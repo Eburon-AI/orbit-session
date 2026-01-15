@@ -1,0 +1,8 @@
+{
+  "name": "Success Class Redesign",
+  "description": "A simplified classroom meeting platform featuring standardized meeting IDs, hideable Orbit control menus, and integrated translation management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
